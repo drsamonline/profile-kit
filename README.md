@@ -1,5 +1,10 @@
 # profile-kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="profile-kit — A small reusable kit for a theme-aware, self-updating GitHub profile — hero banner, metrics card and README generator." width="100%">
+</p>
+<!-- visual:end -->
 
 ![Screenshot](docs/shot.png)
 **A small, reusable kit for a theme-aware, self-updating GitHub profile.**
@@ -12,7 +17,6 @@
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32?style=flat-square)](LICENSE)
 
 **Landing page:** <https://drsamonline.github.io/profile-kit/> &nbsp;·&nbsp; **All projects:** <https://drsamonline.github.io/>
-
 
 Lift it into your own `username/username` profile repo — by hand, or by handing
 this repository to an AI agent — and you get a profile page that:
