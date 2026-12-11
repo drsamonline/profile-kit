@@ -147,6 +147,32 @@ The kit's own landing page lives in `docs/`. To publish something similar:
 
 ---
 
+## The languages panel, without the token and without bytes
+
+`plugin_languages` reads the GitHub languages API, which reports **bytes per language**. The
+known limitation below is about the token; this is about the number. Two repos can have the
+same byte count and wildly different amounts of code, and a repo that is 90% JSON fixtures
+reads as a JSON project.
+
+`tools/loc-card.py` renders the same panel from **real lines of code**, produced by
+`dashboard`'s `tools/loc-metrics.py` (tokei, in its own weekly job), so:
+
+```sh
+python tools/loc-card.py --loc loc.json --out assets/languages-light.svg
+python tools/loc-card.py --loc loc.json --out assets/languages-dark.svg --theme dark
+# or straight from the published file, with no checkout:
+python tools/loc-card.py --url https://drsamonline.github.io/dashboard/play/loc.json \
+    --out assets/languages-light.svg
+```
+
+No token, no third-party action, no network at render time beyond the one fetch. The output is
+deterministic — same input, byte-identical SVG — so a weekly commit appears only when the
+numbers actually moved. The subtitle carries tokei's figures and the generation timestamp, so
+a stale card is visibly stale.
+
+**What it will not do:** it refuses to write a card when the input has no language counts. A
+card that says "0 languages" is the failure mode the metrics action already has.
+
 ## Known limitation: the languages panel is empty under `GITHUB_TOKEN`
 
 `lowlighter/metrics` works with the default `${{ secrets.GITHUB_TOKEN }}`, but its
