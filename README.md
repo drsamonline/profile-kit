@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="profile-kit — A small reusable kit for a theme-aware, self-updating GitHub profile — hero banner, metrics card and README generator." width="100%">
+  <img src="assets/readme/card.svg" alt="profile-kit: A small reusable kit for a theme-aware, self-updating GitHub profile - hero banner, metrics card and README generator." width="100%">
 </p>
 <!-- visual:end -->
 
