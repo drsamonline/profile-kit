@@ -9,12 +9,15 @@
 ![Screenshot](docs/shot.png)
 **A small, reusable kit for a theme-aware, self-updating GitHub profile.**
 
-[![Landing page](https://img.shields.io/badge/landing%20page-open-2e7d32?style=flat-square)](https://drsamonline.github.io/profile-kit/)
-[![All projects](https://img.shields.io/badge/All%20projects-hub-2e7d32?style=flat-square)](https://drsamonline.github.io/)
-[![Offline-first](https://img.shields.io/badge/offline--first-yes-2e7d32?style=flat-square)](https://github.com/drsamonline/profile-kit)
-[![Built with Python](https://img.shields.io/badge/built%20with-Python-3572A5?style=flat-square)](https://github.com/drsamonline/profile-kit)
-[![Type: reusable kit](https://img.shields.io/badge/type-reusable%20kit-586069?style=flat-square)](https://drsamonline.github.io/profile-kit/)
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32?style=flat-square)](LICENSE)
+**[Landing page](https://drsamonline.github.io/profile-kit/)** · **[All projects](https://drsamonline.github.io/)** · a reusable kit
+
+<a href="LICENSE"><img alt="licence: PolyForm NC 1.0.0" src="docs/assets/badge-licence.svg"></a>
+<img alt="offline: yes" src="docs/assets/badge-offline.svg">
+<img alt="built: Python" src="docs/assets/badge-built.svg">
+
+<!-- Three of the six badges were navigation with an image attached, and navigation does not need
+     an image: they are links now. The three that are claims about this kit are drawn by
+     drsamonline/badge-kit rather than fetched from an image service. -->
 
 **Landing page:** <https://drsamonline.github.io/profile-kit/> &nbsp;·&nbsp; **All projects:** <https://drsamonline.github.io/>
 
