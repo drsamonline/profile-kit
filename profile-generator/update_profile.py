@@ -154,7 +154,13 @@ def render_projects(projects, labels):
         lines.append('- **[%s](%s)** \u2014 %s &nbsp;\u00b7&nbsp; [source](%s)'
                      % (p["name"], p["landing"], p["desc"], p["source"]))
     lines += ["", "## Projects by category", ""]
+    # Every category that has a project, not only the ones with a label. Iterating `labels`
+    # alone dropped a project whose category nobody had labelled — silently, which is the worst
+    # way to lose a project from a profile. Found by the first test written for this function.
     order = list(labels.keys())
+    for p in projects:
+        if p["cat"] not in order:
+            order.append(p["cat"])
     if "other" not in order:
         order.append("other")
     for cat in order:

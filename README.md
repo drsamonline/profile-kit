@@ -206,6 +206,19 @@ renders**, which is exactly what `metrics.yml` does.
 
 ---
 
+## Tests
+
+The generator's pure half — `build_projects`, `render_badges`, `render_projects`,
+`replace_region`, `resolve_markers` — runs without a token and without a network:
+
+```
+python3 tests/test_profile.py
+24 passed, 0 failed
+```
+
+The two GitHub calls are not covered here; they need a token and a network, and they are the half
+that fails loudly when it fails.
+
 ## Built with
 
 This profile is assembled from other people's work, and it deserves the credit.
